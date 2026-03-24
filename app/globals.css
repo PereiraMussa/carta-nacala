@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Hide scrollbar globally */
+::-webkit-scrollbar {
+  display: none;
+}
+html {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+@keyframes shake-button {
+  0%, 80%, 100% { transform: translateX(0) rotate(0) scale(1); }
+  82%, 86%, 90%, 94%, 98% { transform: translateX(-4px) rotate(-2deg) scale(1.05); }
+  84%, 88%, 92%, 96% { transform: translateX(4px) rotate(2deg) scale(1.05); }
+}
+
+.animate-shake-button {
+  animation: shake-button 4s ease-in-out infinite;
+}
